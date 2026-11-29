@@ -30,6 +30,7 @@
       .then(function (res) { return res.json().then(function (body) { return { ok: res.ok, body: body }; }); })
       .then(function (r) {
         if (r.ok && r.body.success) {
+          (window.dataLayer = window.dataLayer || []).push({ event: 'contact_form_submit', topic: data.topic });
           form.reset();
           show("Thanks. Your message is on its way, and I'll get back to you soon.", 'ok');
         } else {
