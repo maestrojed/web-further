@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bukkle">
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13" fill="#EAF4F5" stroke="#2A7F87" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- a bookmark ribbon -->
+  <path d="M22 14h20a2 2 0 0 1 2 2v34l-12-8-12 8V16a2 2 0 0 1 2-2z" fill="#2A7F87"/>
+  <path d="M27 26l4 4 7-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
