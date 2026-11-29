@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GitFlow">
+  <rect width="64" height="64" rx="14" fill="#0E1525"/>
+  <path d="M22 12V52" stroke="#4C7DFF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M22 18C22 28 42 22 42 32C42 42 22 36 22 46" fill="none" stroke="#12B886" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="22" cy="14" r="5" fill="#0E1525" stroke="#4C7DFF" stroke-width="4"/>
+  <circle cx="42" cy="32" r="5" fill="#0E1525" stroke="#12B886" stroke-width="4"/>
+  <circle cx="22" cy="50" r="5" fill="#0E1525" stroke="#4C7DFF" stroke-width="4"/>
+</svg>
